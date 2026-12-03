@@ -1,4 +1,7 @@
 # squid-sailing-signalk
+
+> **Deprecated - archived.** squid-sailing-signalk is no longer maintained and has been replaced by __[openmeteo-signalk](https://github.com/inspired-technologies/signalk-openmeteo-plugin)__ (Open-Meteo forecast and current conditions, a choice of weather models, no API key needed for non-commercial use) with new configuration options. Settings are not migrated: install and configure openmeteo-signalk, then disable or uninstall this plugin.
+
 SignalK Plugin to inject forecast data from __[Squid Sailing](https://www.squid-sailing.com/en/)__ service
 ## Install & Use
 *Note: To use this plugin you need to request an apikey, see also https://www.squid-sailing.com/doc-api/ to get started.*
